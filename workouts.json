@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "days": [
+    {
+      "id": "day1",
+      "name": "اليوم الأول",
+      "focus": "صدر وترايسبس",
+      "exercises": [
+        {
+          "name": "ضغط دامبل مسطح (واسع – نص مدى الحركة)",
+          "sets": "3",
+          "reps": "10",
+          "weight": "",
+          "notes": "بعدها 10 تكرارات ضغط واسع (Push-ups)",
+          "original": "3* Flat dp wide half range of motion / 10 reps & 10 reps wide push ups",
+          "lib": [
+            "chest-flat-press",
+            "chest-pushup-wide"
+          ]
+        },
+        {
+          "name": "فلاي + ضغط ضيق (Close Grip Press)",
+          "sets": "3",
+          "reps": "7 - 7 - 25",
+          "weight": "",
+          "notes": "المجموعة التالتة 25 تكرار ضغط بنفس الوزن",
+          "original": "fly - close grip - press 7 reps 2 sets / Third one 25 reps press same weight",
+          "lib": [
+            "chest-fly-db",
+            "chest-close-press"
+          ]
+        },
+        {
+          "name": "فلاي ماشين",
+          "sets": "4",
+          "reps": "8 - 8 - 8 - 25",
+          "weight": "",
+          "notes": "آخر مجموعة 25 تكرار",
+          "original": "fly machine 8-8-8 last sett 25",
+          "lib": [
+            "chest-fly-machine"
+          ]
+        },
+        {
+          "name": "متوازي (Dips)",
+          "sets": "3",
+          "reps": "12",
+          "weight": "",
+          "notes": "",
+          "original": "dips 3*12",
+          "lib": [
+            "chest-dips",
+            "tri-dips"
+          ]
+        },
+        {
+          "name": "ترايسبس Tri Top",
+          "sets": "4",
+          "reps": "8 - 8 - 8 - 25",
+          "weight": "",
+          "notes": "آخر مجموعة 25 تكرار",
+          "original": "tri top 8-8-8 last sett 25 reps",
+          "lib": [
+            "tri-pushdown"
+          ]
+        },
+        {
+          "name": "سينجل كيك باك",
+          "sets": "3",
+          "reps": "8 لكل ذراع",
+          "weight": "",
+          "notes": "",
+          "original": "single kick backs 8-8 each 3 sets",
+          "lib": [
+            "tri-kickback"
+          ]
+        }
+      ]
+    }
+  ]
+}

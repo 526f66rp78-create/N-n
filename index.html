@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7c3aed">
+<meta name="dola-flat" content="1">
+<title>برنامج دولا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>برنامج دولا 💜</h1>
+    <small id="subtitle">الأكل · الدايت · التمارين</small>
+  </div>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="تغيير الثيم">🌙</button>
+</header>
+
+<main class="wrap">
+  <div id="error" class="err" hidden></div>
+  <section id="tab-home" hidden></section>
+  <section id="tab-food" hidden></section>
+  <section id="tab-diet" hidden></section>
+  <section id="tab-workouts" hidden></section>
+  <section id="tab-body" hidden></section>
+  <footer class="note">القيم الغذائية تقريبية وللتقدير فقط، ومش بديل لاستشارة أخصائي تغذية أو مدرب.</footer>
+</main>
+
+<nav class="nav" aria-label="التنقل"><div class="nav-in" id="nav"></div></nav>
+<div id="toast" class="toast" hidden></div>
+
+<script src="app.js"></script>
+<script src="ui.js"></script>
+<script src="home.js"></script>
+<script src="food.js"></script>
+<script src="diet.js"></script>
+<script src="workouts.js"></script>
+<script src="body3d.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>

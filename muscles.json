@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "groups": {
+    "chest": {
+      "ar": "الصدر", "en": "Pectoralis Major",
+      "where": "قدام القفص الصدري، من عظمة القص والترقوة لحد عظمة العضد (أعلى الذراع).",
+      "function": "بتضم الذراع قدام الجسم وبتدفعها لقدام (حركات الضغط).",
+      "heads": { "chest_up": "الصدر العلوي", "chest_mid": "الصدر الأوسط", "chest_low": "الصدر السفلي" }
+    },
+    "shoulders": {
+      "ar": "الأكتاف", "en": "Deltoids",
+      "where": "غطاء مستدير فوق مفصل الكتف، من الترقوة ولوح الكتف لحد جانب عظمة العضد.",
+      "function": "رفع الذراع لقدام وللجانب ولورا.",
+      "heads": { "delt_f": "الكتف الأمامي", "delt_s": "الكتف الجانبي", "delt_r": "الكتف الخلفي" }
+    },
+    "biceps": {
+      "ar": "البايسبس", "en": "Biceps Brachii",
+      "where": "مقدمة العضد بين الكتف والكوع.",
+      "function": "ثني الكوع وتدوير الساعد لفوق، ومساعدة في رفع الذراع لقدام.",
+      "heads": { "bi_long": "الرأس الطويل (الخارجي)", "bi_short": "الرأس القصير (الداخلي)" }
+    },
+    "triceps": {
+      "ar": "الترايسبس", "en": "Triceps Brachii",
+      "where": "ضهر العضد بين الكتف والكوع، وهو أكبر من البايسبس.",
+      "function": "فرد الكوع (عكس البايسبس).",
+      "heads": { "tri_long": "الرأس الطويل", "tri_lat": "الرأس الجانبي (الخارجي)", "tri_med": "الرأس الداخلي (قرب الكوع)" }
+    },
+    "forearms": {
+      "ar": "الساعد", "en": "Forearm Muscles",
+      "where": "بين الكوع والرسغ، مجموعة عضلات قدام وورا.",
+      "function": "قبضة اليد وحركة الرسغ والأصابع.",
+      "heads": { "fa_flex": "عضلات الساعد الأمامية (القابضة)", "fa_ext": "عضلات ظهر الساعد (الباسطة)" }
+    },
+    "abs": {
+      "ar": "البطن", "en": "Rectus Abdominis",
+      "where": "مقدمة البطن من أسفل الصدر لعظمة الحوض، على هيئة مربعات (السِكس باك).",
+      "function": "ثني الجذع لقدام وتثبيت العمود الفقري.",
+      "heads": { "abs_up": "البطن العلوية", "abs_low": "البطن السفلية" }
+    },
+    "obliques": {
+      "ar": "البطن الجانبية", "en": "Obliques",
+      "where": "جانبي البطن فوق عظمة الحوض.",
+      "function": "لف الجذع وميله للجانب.",
+      "heads": { "obl": "البطن الجانبية" }
+    },
+    "traps": {
+      "ar": "الترابيس", "en": "Trapezius",
+      "where": "من أسفل الجمجمة والرقبة لحد منتصف الظهر، على شكل معين بين لوحي الكتف.",
+      "function": "رفع الكتفين وشدّ لوحي الكتف لورا وتحت.",
+      "heads": { "trap_up": "الترابيس العلوي (جنب الرقبة)", "trap_mid": "الترابيس الأوسط والسفلي" }
+    },
+    "lats": {
+      "ar": "الظهر العريض", "en": "Latissimus Dorsi",
+      "where": "جانبي الظهر من أسفل الإبط لحد أسفل الظهر، وهي اللي بتدّي شكل V.",
+      "function": "سحب الذراع لتحت ولورا (حركات السحب).",
+      "heads": { "lat_up": "اللاتس العلوي (العرض)", "lat_low": "اللاتس السفلي (السُمك)" }
+    },
+    "lowerback": {
+      "ar": "أسفل الظهر", "en": "Erector Spinae",
+      "where": "على جانبي العمود الفقري من الحوض لحد منتصف الظهر.",
+      "function": "فرد الظهر وتثبيت العمود الفقري.",
+      "heads": { "lb": "أسفل الظهر" }
+    },
+    "glutes": {
+      "ar": "المؤخرة", "en": "Gluteals",
+      "where": "حوالين الحوض من ورا.",
+      "function": "فرد الفخذ لورا وفتح الرجل للجانب.",
+      "heads": { "glute_max": "الجلوتس الكبرى", "glute_med": "الجلوتس الوسطى (الجانبية)" }
+    },
+    "quads": {
+      "ar": "الفخذ الأمامي", "en": "Quadriceps",
+      "where": "مقدمة وجانب الفخذ من الحوض لحد الركبة.",
+      "function": "فرد الركبة.",
+      "heads": { "quad_rf": "الرباعية الوسطى (المستقيمة)", "quad_vl": "الرباعية الخارجية", "quad_vm": "الرباعية الداخلية (قطرة الدمع)" }
+    },
+    "hamstrings": {
+      "ar": "الفخذ الخلفي", "en": "Hamstrings",
+      "where": "ضهر الفخذ بين المؤخرة والركبة.",
+      "function": "ثني الركبة وفرد الفخذ لورا.",
+      "heads": { "ham_bf": "الجزء الخارجي", "ham_st": "الجزء الداخلي" }
+    },
+    "calves": {
+      "ar": "السمانة", "en": "Calves",
+      "where": "ضهر الساق تحت الركبة لحد الكعب.",
+      "function": "رفع الكعب (الوقوف على أطراف الصوابع).",
+      "heads": { "calf_g": "السمانة (الغاسترو)", "calf_s": "السمانة السفلية (السولس)" }
+    }
+  },
+  "exercises": [
+    { "id": "chest-flat-press", "ar": "ضغط مسطح (بار أو دامبل)", "en": "Flat Bench Press", "primary": ["chest_mid"], "secondary": ["chest_low", "chest_up", "delt_f", "tri_lat", "tri_long"], "where": "منتصف الصدر، مع مساعدة من الكتف الأمامي والترايسبس." },
+    { "id": "chest-incline-press", "ar": "ضغط مائل", "en": "Incline Press", "primary": ["chest_up"], "secondary": ["chest_mid", "delt_f", "tri_lat"], "where": "الجزء العلوي من الصدر، تحت الترقوة مباشرة." },
+    { "id": "chest-decline-press", "ar": "ضغط سفلي (Decline)", "en": "Decline Press", "primary": ["chest_low"], "secondary": ["chest_mid", "tri_lat", "tri_long"], "where": "الجزء السفلي من الصدر عند الحافة السفلية للعضلة." },
+    { "id": "chest-fly-db", "ar": "فلاي دامبل", "en": "Dumbbell Fly", "primary": ["chest_mid"], "secondary": ["chest_up", "delt_f"], "where": "منتصف الصدر من الجانب الداخلي، حركة فتح وضم والكوع مفرود شوية." },
+    { "id": "chest-fly-machine", "ar": "فلاي ماشين (Pec Deck)", "en": "Machine Fly", "primary": ["chest_mid"], "secondary": ["chest_up", "chest_low", "delt_f"], "where": "منتصف الصدر، والعصرة بتكون عند ضم الذراعين قدامك." },
+    { "id": "chest-close-press", "ar": "ضغط ضيق (Close Grip Press)", "en": "Close Grip Press", "primary": ["chest_mid"], "secondary": ["tri_med", "tri_lat", "tri_long", "delt_f"], "where": "الجزء الداخلي من الصدر (قريب من عظمة القص)، وشغل أكتر للترايسبس." },
+    { "id": "chest-pushup-wide", "ar": "ضغط أرضي واسع (Wide Push-ups)", "en": "Wide Push-ups", "primary": ["chest_mid"], "secondary": ["chest_low", "delt_f", "tri_lat"], "where": "الصدر من برا ومنتصفه، لأن الإيدين أوسع من الكتفين." },
+    { "id": "chest-cable-cross", "ar": "كروس أوفر كابل من فوق", "en": "Cable Crossover", "primary": ["chest_low"], "secondary": ["chest_mid"], "where": "الجزء السفلي من الصدر، والكابل نازل من فوق لتحت." },
+    { "id": "chest-dips", "ar": "متوازي بميلان للأمام (Dips)", "en": "Chest Dips", "primary": ["chest_low"], "secondary": ["tri_long", "tri_lat", "tri_med", "delt_f"], "where": "الجزء السفلي من الصدر، والترايسبس بيشتغل معاه." },
+
+    { "id": "shoulder-press", "ar": "ضغط كتف", "en": "Shoulder Press", "primary": ["delt_f", "delt_s"], "secondary": ["tri_lat", "tri_long", "trap_up"], "where": "قمة الكتف: الجزء الأمامي والجانبي." },
+    { "id": "lateral-raise", "ar": "رفرفة جانبي", "en": "Lateral Raise", "primary": ["delt_s"], "secondary": ["trap_up"], "where": "الجزء الجانبي (الخارجي) من الكتف، وهو اللي بيدّي عرض للكتفين." },
+    { "id": "front-raise", "ar": "رفرفة أمامي", "en": "Front Raise", "primary": ["delt_f"], "secondary": ["chest_up"], "where": "مقدمة الكتف." },
+    { "id": "rear-delt-fly", "ar": "رفرفة خلفي", "en": "Rear Delt Fly", "primary": ["delt_r"], "secondary": ["trap_mid"], "where": "الجزء الخلفي من الكتف." },
+    { "id": "face-pull", "ar": "فيس بول", "en": "Face Pull", "primary": ["delt_r", "trap_mid"], "secondary": [], "where": "الكتف الخلفي وبين لوحي الكتف." },
+    { "id": "upright-row", "ar": "سحب عمودي", "en": "Upright Row", "primary": ["delt_s", "trap_up"], "secondary": ["delt_f"], "where": "الكتف الجانبي والترابيس العلوي جنب الرقبة." },
+
+    { "id": "barbell-curl", "ar": "بايسبس بار", "en": "Barbell Curl", "primary": ["bi_long", "bi_short"], "secondary": ["fa_flex"], "where": "مقدمة العضد بالكامل." },
+    { "id": "incline-curl", "ar": "بايسبس على بنش مائل", "en": "Incline Curl", "primary": ["bi_long"], "secondary": ["fa_flex"], "where": "الرأس الطويل (الخارجي)، لأن الذراع بتتمدد لورا." },
+    { "id": "preacher-curl", "ar": "بريتشر كيرل", "en": "Preacher Curl", "primary": ["bi_short"], "secondary": ["fa_flex"], "where": "الرأس القصير (الداخلي) وأسفل العضلة قرب الكوع." },
+    { "id": "hammer-curl", "ar": "هامر كيرل", "en": "Hammer Curl", "primary": ["bi_long", "fa_flex"], "secondary": [], "where": "الجزء الخارجي من البايسبس وأعلى الساعد." },
+
+    { "id": "tri-pushdown", "ar": "ترايسبس كابل لتحت (Pushdown)", "en": "Triceps Pushdown", "primary": ["tri_lat"], "secondary": ["tri_med", "tri_long"], "where": "الرأس الجانبي (الخارجي) على ضهر الذراع من برا." },
+    { "id": "tri-overhead", "ar": "ترايسبس فوق الراس", "en": "Overhead Extension", "primary": ["tri_long"], "secondary": ["tri_lat", "tri_med"], "where": "الرأس الطويل على ضهر الذراع من جوه، وبيتمدد أكتر لما الذراع فوق الراس." },
+    { "id": "skull-crusher", "ar": "سكل كراشر", "en": "Skull Crusher", "primary": ["tri_long", "tri_lat"], "secondary": ["tri_med"], "where": "ضهر الذراع: الرأس الطويل والجانبي." },
+    { "id": "tri-kickback", "ar": "كيك باك (ترايسبس)", "en": "Triceps Kickback", "primary": ["tri_lat", "tri_long"], "secondary": ["tri_med", "delt_r"], "where": "ضهر الذراع كله، والعصرة عند فرد الكوع بالكامل." },
+    { "id": "tri-dips", "ar": "متوازي معتدل (للترايسبس)", "en": "Triceps Dips", "primary": ["tri_lat", "tri_med"], "secondary": ["tri_long", "chest_low", "delt_f"], "where": "ضهر الذراع، والجسم عمودي ومن غير ميل للأمام." },
+
+    { "id": "wrist-curl", "ar": "رسغ (Wrist Curl)", "en": "Wrist Curl", "primary": ["fa_flex"], "secondary": [], "where": "الجزء الأمامي من الساعد." },
+    { "id": "reverse-wrist-curl", "ar": "رسغ عكسي", "en": "Reverse Wrist Curl", "primary": ["fa_ext"], "secondary": [], "where": "ضهر الساعد." },
+    { "id": "reverse-curl", "ar": "بايسبس عكسي", "en": "Reverse Curl", "primary": ["fa_ext"], "secondary": ["bi_long", "bi_short"], "where": "ضهر الساعد وأعلى الساعد من برا." },
+
+    { "id": "crunch", "ar": "كرانش", "en": "Crunch", "primary": ["abs_up"], "secondary": ["obl"], "where": "الجزء العلوي من البطن." },
+    { "id": "leg-raise", "ar": "رفع رجل", "en": "Leg Raise", "primary": ["abs_low"], "secondary": ["abs_up", "quad_rf"], "where": "الجزء السفلي من البطن تحت السُرة." },
+    { "id": "cable-crunch", "ar": "كرانش كابل", "en": "Cable Crunch", "primary": ["abs_up", "abs_low"], "secondary": ["obl"], "where": "البطن كلها مع انحناء الجذع لقدام." },
+    { "id": "plank", "ar": "بلانك", "en": "Plank", "primary": ["abs_up", "abs_low"], "secondary": ["obl", "glute_max", "delt_f"], "where": "البطن كلها كتثبيت من غير حركة." },
+    { "id": "russian-twist", "ar": "روسيان تويست", "en": "Russian Twist", "primary": ["obl"], "secondary": ["abs_up", "abs_low"], "where": "جانبي البطن مع لف الجذع." },
+    { "id": "side-bend", "ar": "ميل جانبي بدامبل", "en": "Side Bend", "primary": ["obl"], "secondary": [], "where": "جانب البطن فوق عظمة الحوض." },
+
+    { "id": "shrug", "ar": "شراجز (رفع الكتف)", "en": "Shrugs", "primary": ["trap_up"], "secondary": ["trap_mid"], "where": "الترابيس العلوي، من الرقبة لقمة الكتف." },
+
+    { "id": "lat-pulldown", "ar": "سحب أمامي واسع", "en": "Wide Lat Pulldown", "primary": ["lat_up"], "secondary": ["bi_long", "bi_short", "trap_mid", "delt_r"], "where": "جانبي الظهر من فوق (عرض الظهر)." },
+    { "id": "pullup", "ar": "عقلة", "en": "Pull-up", "primary": ["lat_up"], "secondary": ["lat_low", "bi_long", "trap_mid", "delt_r"], "where": "جانبي الظهر من فوق، والبايسبس بيشتغل معاها." },
+    { "id": "seated-row", "ar": "سحب أرضي (Seated Row)", "en": "Seated Cable Row", "primary": ["lat_low", "trap_mid"], "secondary": ["bi_short", "delt_r"], "where": "منتصف الظهر وأسفل اللاتس (سُمك الظهر)." },
+    { "id": "bb-row", "ar": "تجديف بار", "en": "Barbell Row", "primary": ["lat_low", "trap_mid"], "secondary": ["lb", "delt_r", "bi_long"], "where": "منتصف الظهر وسُمكه." },
+    { "id": "db-row", "ar": "تجديف دامبل بذراع واحدة", "en": "One-Arm Dumbbell Row", "primary": ["lat_low", "lat_up"], "secondary": ["trap_mid", "delt_r", "bi_short"], "where": "جانب الظهر وأسفل اللاتس على ناحية واحدة." },
+    { "id": "straight-arm", "ar": "سحب مستقيم بالكابل", "en": "Straight-Arm Pulldown", "primary": ["lat_up", "lat_low"], "secondary": ["tri_long"], "where": "اللاتس بالكامل من غير مساعدة كبيرة من البايسبس." },
+
+    { "id": "deadlift", "ar": "ديدليفت", "en": "Deadlift", "primary": ["lb", "glute_max", "ham_bf", "ham_st"], "secondary": ["trap_up", "trap_mid", "lat_low", "quad_rf", "fa_flex"], "where": "السلسلة الخلفية كلها: أسفل الظهر والمؤخرة وضهر الفخذ." },
+    { "id": "back-extension", "ar": "هايبر اكستنشن", "en": "Back Extension", "primary": ["lb"], "secondary": ["glute_max", "ham_bf", "ham_st"], "where": "أسفل الظهر على جانبي العمود الفقري." },
+    { "id": "good-morning", "ar": "جود مورننج", "en": "Good Morning", "primary": ["lb", "ham_bf", "ham_st"], "secondary": ["glute_max"], "where": "أسفل الظهر وضهر الفخذ." },
+
+    { "id": "hip-thrust", "ar": "هيب ثراست", "en": "Hip Thrust", "primary": ["glute_max"], "secondary": ["ham_bf", "ham_st", "quad_rf"], "where": "المؤخرة (الجلوتس الكبرى) عند الرفع لفوق." },
+    { "id": "glute-kickback", "ar": "كيك باك للمؤخرة", "en": "Glute Kickback", "primary": ["glute_max"], "secondary": ["ham_st"], "where": "المؤخرة من ورا." },
+    { "id": "hip-abduction", "ar": "ماشين فتح الرجل", "en": "Hip Abduction", "primary": ["glute_med"], "secondary": ["glute_max"], "where": "جانب المؤخرة (أعلى الحوض من برا)." },
+    { "id": "bulgarian", "ar": "بلغاري سبليت سكوات", "en": "Bulgarian Split Squat", "primary": ["glute_max", "quad_vl"], "secondary": ["quad_rf", "quad_vm", "ham_bf"], "where": "المؤخرة والفخذ الأمامي على رجل واحدة." },
+
+    { "id": "squat", "ar": "سكوات", "en": "Squat", "primary": ["quad_rf", "quad_vl", "quad_vm"], "secondary": ["glute_max", "lb", "calf_s"], "where": "مقدمة الفخذ كلها مع المؤخرة." },
+    { "id": "leg-press", "ar": "ليج بريس", "en": "Leg Press", "primary": ["quad_vl", "quad_vm", "quad_rf"], "secondary": ["glute_max"], "where": "مقدمة الفخذ." },
+    { "id": "leg-extension", "ar": "ليج اكستنشن", "en": "Leg Extension", "primary": ["quad_rf", "quad_vl", "quad_vm"], "secondary": [], "where": "مقدمة الفخذ، من غير مشاركة المؤخرة." },
+    { "id": "hack-squat", "ar": "هاك سكوات", "en": "Hack Squat", "primary": ["quad_vl", "quad_vm"], "secondary": ["glute_max", "quad_rf"], "where": "الفخذ من برا ومن جوه (قطرة الدمع قرب الركبة)." },
+    { "id": "lunge", "ar": "لانجز", "en": "Lunges", "primary": ["quad_rf", "quad_vl", "quad_vm", "glute_max"], "secondary": ["ham_bf", "ham_st", "calf_g"], "where": "مقدمة الفخذ والمؤخرة، رجل رجل." },
+
+    { "id": "leg-curl", "ar": "ليج كيرل", "en": "Leg Curl", "primary": ["ham_bf", "ham_st"], "secondary": ["calf_g"], "where": "ضهر الفخذ بالكامل." },
+    { "id": "rdl", "ar": "رومانيان ديدليفت", "en": "Romanian Deadlift", "primary": ["ham_bf", "ham_st"], "secondary": ["glute_max", "lb"], "where": "ضهر الفخذ، والشد بيكون عند نزول الوزن." },
+
+    { "id": "standing-calf", "ar": "سمانة وقوف", "en": "Standing Calf Raise", "primary": ["calf_g"], "secondary": ["calf_s"], "where": "كتلة السمانة الكبيرة ورا الساق." },
+    { "id": "seated-calf", "ar": "سمانة جلوس", "en": "Seated Calf Raise", "primary": ["calf_s"], "secondary": ["calf_g"], "where": "الجزء السفلي من السمانة تحت الغاسترو." }
+  ]
+}
