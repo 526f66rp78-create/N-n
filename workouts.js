@@ -69,6 +69,13 @@
       if (libs.length) info.append(el("button", { type: "button", class: "btn soft sm", style: "margin-top:6px", onclick: function () {
         Dola.go("body"); if (window.DolaBody) DolaBody.show(libs);
       } }, "📍 وريني على الجسم"));
+      var vref = (window.DolaBody && libs.length && DolaBody.exercise(libs[0])) || { ar: ex.name, en: ex.name, video: ex.video };
+      if (ex.video) vref = Object.assign({}, vref, { video: ex.video });
+      var vrow = el("div", { class: "row", style: "margin-top:6px;gap:6px" });
+      if (window.DolaBody) DolaBody.videoLinks(vref).forEach(function (v) {
+        vrow.append(el("a", { class: "vid", href: v.url, target: "_blank", rel: "noopener noreferrer" }, v.label));
+      });
+      info.append(vrow);
       if (ex.original) info.append(el("details", { style: "margin-top:4px" }, el("summary", {}, "النص الأصلي"), ex.original));
       card.append(el("div", { class: "ex" + (isDone ? " done" : "") }, ck, info));
     });
