@@ -76,6 +76,173 @@
           ]
         }
       ]
+    },
+    {
+      "id": "day2",
+      "name": "اليوم التاني",
+      "focus": "ضهر وبايسبس",
+      "exercises": [
+        {
+          "name": "تجديف دامبل + تجديف بار عكسي (Reverse Bent-Over Row)",
+          "sets": "2",
+          "reps": "8 - 8",
+          "weight": "",
+          "notes": "سوبر ست مع التجديف العكسي",
+          "original": "dumbbell row 2*8 super reverse bent over row",
+          "lib": [
+            "db-row",
+            "bb-row"
+          ]
+        },
+        {
+          "name": "عقلة واسعة + عقلة عكسية (Pull-ups)",
+          "sets": "2",
+          "reps": "8 - 8",
+          "weight": "",
+          "notes": "واسعة ثم عكسية",
+          "original": "pull ups 8/8 wide~ reverse",
+          "lib": [
+            "pullup"
+          ]
+        },
+        {
+          "name": "سحب أرضي (Seated Row)",
+          "sets": "3",
+          "reps": "6 - 8 - 25",
+          "weight": "",
+          "notes": "المجموعة التالتة 25 تكرار",
+          "original": "seatd row 6-8-12 / Third sett 25 rep",
+          "lib": [
+            "seated-row"
+          ]
+        },
+        {
+          "name": "بول أوفر دامبل (Pullover)",
+          "sets": "3",
+          "reps": "8 - 8 - 25",
+          "weight": "",
+          "notes": "المجموعة التالتة 25 تكرار",
+          "original": "pull over 8-8-8 / Third sett 25 rep",
+          "lib": [
+            "db-pullover"
+          ]
+        },
+        {
+          "name": "أسفل الضهر (Back Extension)",
+          "sets": "3",
+          "reps": "15",
+          "weight": "",
+          "notes": "5 بطيء، 5 عادي، 5 بطيء",
+          "original": "lower back extension 3*15 / 5 slow 5 normal 5 slow",
+          "lib": [
+            "back-extension"
+          ]
+        },
+        {
+          "name": "سبايدر كيرل + كيرل قاعد (Spider & Seated Curl)",
+          "sets": "2",
+          "reps": "8 - 8",
+          "weight": "",
+          "notes": "",
+          "original": "spider curl & seatd curl 8-8",
+          "lib": [
+            "preacher-curl",
+            "incline-curl"
+          ]
+        },
+        {
+          "name": "بايسبس بار Z (Z-Bar Curl)",
+          "sets": "2",
+          "reps": "12 - 25",
+          "weight": "",
+          "notes": "آخر مجموعة 25 تكرار",
+          "original": "bar z curl 12*2 / Last sett 25 rep",
+          "lib": [
+            "barbell-curl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day3",
+      "name": "اليوم التالت",
+      "focus": "أكتاف وكارديو",
+      "exercises": [
+        {
+          "name": "ضغط كتف قاعد بذراع واحدة (بدون راحة)",
+          "sets": "",
+          "reps": "",
+          "weight": "",
+          "notes": "بدون راحة بين الذراعين",
+          "original": "One hand seatd press with out rest",
+          "lib": [
+            "shoulder-press"
+          ]
+        },
+        {
+          "name": "رفرفة جانبي قاعد (Drop Set)",
+          "sets": "3",
+          "reps": "6 - 8 - 10",
+          "weight": "",
+          "notes": "دروب ست",
+          "original": "seatd lateral raises drop sit 6/8/10",
+          "lib": [
+            "lateral-raise"
+          ]
+        },
+        {
+          "name": "رفرفة خلفي (Reverse Fly)",
+          "sets": "3",
+          "reps": "15",
+          "weight": "",
+          "notes": "",
+          "original": "reverse fly 3*15",
+          "lib": [
+            "rear-delt-fly"
+          ]
+        },
+        {
+          "name": "رفرفة جانبي بذراع واحدة (بدون راحة)",
+          "sets": "4",
+          "reps": "10",
+          "weight": "",
+          "notes": "بدون راحة",
+          "original": "single lateral raises 4*10 with out rest",
+          "lib": [
+            "lateral-raise"
+          ]
+        },
+        {
+          "name": "رفرفة أمامي بذراع واحدة",
+          "sets": "4",
+          "reps": "10",
+          "weight": "",
+          "notes": "",
+          "original": "single front raises 4*10",
+          "lib": [
+            "front-raise"
+          ]
+        },
+        {
+          "name": "فيس بول (Face Pull)",
+          "sets": "3",
+          "reps": "15",
+          "weight": "",
+          "notes": "",
+          "original": "face pull 3*15",
+          "lib": [
+            "face-pull"
+          ]
+        },
+        {
+          "name": "كارديو 45 دقيقة",
+          "sets": "1",
+          "reps": "45 دقيقة",
+          "weight": "",
+          "notes": "",
+          "original": "Cardio 45 min"
+        }
+      ]
     }
   ]
 }
