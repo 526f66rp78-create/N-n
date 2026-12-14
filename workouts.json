@@ -76,6 +76,92 @@
           ]
         }
       ]
+    },
+    {
+      "id": "day2",
+      "name": "اليوم التاني",
+      "focus": "ضهر وبايسبس",
+      "exercises": [
+        {
+          "name": "تجديف دامبل + تجديف بار عكسي (Reverse Bent-Over Row)",
+          "sets": "2",
+          "reps": "8 - 8",
+          "weight": "",
+          "notes": "بعدها سوبر ست تجديف عكسي",
+          "original": "dumbbell row 2x8, super reverse bent-over row",
+          "lib": [
+            "db-row",
+            "bb-row"
+          ]
+        },
+        {
+          "name": "عقلة واسعة + عقلة عكسية (Pull-ups)",
+          "sets": "2",
+          "reps": "8 - 8",
+          "weight": "",
+          "notes": "واسعة ثم عكسية",
+          "original": "pull-ups 8/8 wide, reverse",
+          "lib": [
+            "pullup"
+          ]
+        },
+        {
+          "name": "سحب أرضي (Seated Row)",
+          "sets": "3",
+          "reps": "6 - 8 - 25",
+          "weight": "",
+          "notes": "المجموعة التالتة 25 تكرار",
+          "original": "seated row 6-8-12, third set 25 reps",
+          "lib": [
+            "seated-row"
+          ]
+        },
+        {
+          "name": "بول أوفر دامبل (Pullover)",
+          "sets": "3",
+          "reps": "8 - 8 - 25",
+          "weight": "",
+          "notes": "المجموعة التالتة 25 تكرار",
+          "original": "pullover 8-8-8, third set 25 reps",
+          "lib": [
+            "db-pullover"
+          ]
+        },
+        {
+          "name": "أسفل الضهر (Back Extension)",
+          "sets": "3",
+          "reps": "15",
+          "weight": "",
+          "notes": "5 بطيء، 5 عادي، 5 بطيء",
+          "original": "lower back extension 3x15 (5 slow, 5 normal, 5 slow)",
+          "lib": [
+            "back-extension"
+          ]
+        },
+        {
+          "name": "سبايدر كيرل + كيرل قاعد",
+          "sets": "2",
+          "reps": "8 - 8",
+          "weight": "",
+          "notes": "",
+          "original": "spider curl and seated curl 8-8",
+          "lib": [
+            "preacher-curl",
+            "incline-curl"
+          ]
+        },
+        {
+          "name": "بايسبس Z-Bar",
+          "sets": "2",
+          "reps": "12 - 25",
+          "weight": "",
+          "notes": "آخر مجموعة 25 تكرار",
+          "original": "Z-bar curl 2x12, last set 25 reps",
+          "lib": [
+            "barbell-curl"
+          ]
+        }
+      ]
     }
   ]
 }

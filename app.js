@@ -77,6 +77,7 @@
     { id: "food", ar: "الأكل", ic: "🥗" },
     { id: "diet", ar: "الدايت", ic: "📋" },
     { id: "workouts", ar: "التمارين", ic: "💪" },
+    { id: "progress", ar: "التقدم", ic: "📈" },
     { id: "body", ar: "الجسم", ic: "🧍" }
   ];
   Dola.tabs = TABS;

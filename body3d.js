@@ -218,7 +218,7 @@
     group: null, head: null, exs: [], external: false, layer: "sup",
     theta: 0.5, pitch: 0.12, target: null, auto: true,
     fx: 0, fy: 0, zoom: 1, tz: null,
-    canvas: null, ctx: null, w: 0, h: 0, scale: 1, frame: [], drag: null, ptrs: {}, t0: 0, dirty: true,
+    heat: null, heatOn: true, heatBtn: null, heatLegend: null, canvas: null, ctx: null, w: 0, h: 0, scale: 1, frame: [], drag: null, ptrs: {}, t0: 0, dirty: true,
     panel: null, chips: null, root: null, layerBtns: {}, sres: null
   };
   var reduce = global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -303,7 +303,12 @@
       if (S.head) return S.head === p.head ? P.sel : (S.headGroup[p.head] === S.group ? P.selSoft : P.dim);
       return S.headGroup[p.head] === S.group ? P.sel : P.dim;
     }
+    if (S.heatOn && S.heat && Object.keys(S.heat).length) return S.heat[p.head] != null ? heatColor(S.heat[p.head]) : P.dim;
     return p.layer === "d" ? P.deep : P.muscle;
+  }
+  /* لون الإجهاد حسب أيام الراحة: أحمر = متمرنة حالًا، أخضر = جاهزة */
+  function heatColor(days) {
+    return days <= 1 ? "#ef4444" : days === 2 ? "#f97316" : days === 3 ? "#eab308" : days <= 6 ? "#22c55e" : "#38bdf8";
   }
 
   function wrap(a) { while (a > Math.PI) a -= 2 * Math.PI; while (a < -Math.PI) a += 2 * Math.PI; return a; }
@@ -636,6 +641,11 @@
     ["الذراع", .36, .25, 2.4], ["✋ اليد", .40, -.07, 6.2], ["الحوض والفخذ", .08, -.15, 2.0], ["الساق", .1, -.66, 2.6], ["🦶 القدم", .1, -.86, 6.2]
   ];
 
+  function syncHeat() {
+    if (S.heatBtn) S.heatBtn.classList.toggle("on", S.heatOn);
+    if (S.heatLegend) S.heatLegend.hidden = !(S.heatOn && S.heat && Object.keys(S.heat).length);
+  }
+
   function init(root, data) {
     S.root = root; S.muscles = data.muscles; S.plan = data.plan || {};
     Object.keys(S.muscles.groups).forEach(function (g) {
@@ -665,6 +675,17 @@
       S.layerBtns[a[0]] = b; lay.append(b);
     });
 
+    try { var hv = localStorage.getItem("dola.heat"); if (hv != null) S.heatOn = hv === "1"; } catch (e) {}
+    S.heatBtn = el("button", { type: "button", class: "b3-tool" + (S.heatOn ? " on" : ""), onclick: function () {
+      S.heatOn = !S.heatOn; try { localStorage.setItem("dola.heat", S.heatOn ? "1" : "0"); } catch (e) {}
+      syncHeat(); inv();
+    } }, "🔥 الإجهاد");
+    lay.append(S.heatBtn);
+    S.heatLegend = el("div", { class: "b3-heatleg" });
+    [["#ef4444", "النهاردة/إمبارح"], ["#f97316", "من يومين"], ["#eab308", "من 3 أيام"], ["#22c55e", "جاهزة (4-6)"], ["#38bdf8", "أسبوع+"]].forEach(function (a) {
+      var d = el("i", {}); d.style.background = a[0]; S.heatLegend.append(el("span", {}, d, a[1]));
+    });
+    syncHeat();
     var regions = el("div", { class: "scroller" });
     REGIONS.forEach(function (r) { regions.append(el("button", { type: "button", class: "chip", onclick: function () { goRegion(r[1], r[2], r[3]); } }, r[0])); });
 
@@ -678,7 +699,7 @@
       b.setAttribute("data-g", g); S.chips.append(b);
     });
     S.panel = el("div", { class: "b3-panel", "aria-live": "polite" });
-    root.append(stage, tools, lay, regions, search, S.sres, S.chips, S.panel, buildIndex());
+    root.append(stage, tools, lay, S.heatLegend, regions, search, S.sres, S.chips, S.panel, buildIndex());
 
     S.canvas = canvas; S.ctx = canvas.getContext("2d");
     resize();
@@ -744,6 +765,7 @@
 
   global.DolaBody = {
     init: init,
+    setHeat: function (h) { S.heat = h || {}; syncHeat(); inv(); },
     setPlan: function (p) { S.plan = p || {}; if (S.panel) render(); },
     show: function (ids) {
       ids = (ids || []).filter(function (id) { return S.exById[id]; });

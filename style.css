@@ -223,7 +223,7 @@ dialog::backdrop{background:rgba(10,8,30,.55);backdrop-filter:blur(3px)}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
 .xrow{border:1.5px dashed var(--line);border-radius:16px;padding:10px;margin:10px 0}
-.toast{position:fixed;inset-inline:0;bottom:calc(var(--nav-h) + 26px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:50;pointer-events:none}
+.toast{position:fixed;inset-inline:0;bottom:calc(var(--nav-h) + 26px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:95;pointer-events:none}
 .toast span{background:#1d1b33;color:#fff;border-radius:999px;padding:9px 20px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.35);animation:pop .3s ease}
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.9)}to{opacity:1;transform:none}}
 .err{background:#fff1f2;color:#9f1239;border:1px solid #fecdd3;border-radius:16px;padding:14px;margin:14px}
@@ -252,3 +252,89 @@ footer.note{margin:22px 6px 0;color:var(--muted);font-size:.8rem;text-align:cent
 .b3-idx{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
 .b3-idx summary{font-weight:700;color:var(--ink);font-size:.95rem}
 .b3-gh{margin:12px 0 2px;font-size:.88rem;color:var(--muted)}
+
+/* ===== التقدّم ===== */
+.pg-hero{position:relative;overflow:hidden}
+.pg-hero::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--brand)}
+.pg-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.pg-lvn{font-size:.78rem;color:var(--muted)}
+.pg-lv b{font-size:1.15rem}
+.pg-stat{text-align:center}.pg-stat b{display:block;font-size:1.35rem;line-height:1.2}.pg-stat span{font-size:.75rem;color:var(--muted)}
+.pg-mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pg-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.pg-badge{border:1.5px dashed var(--line);border-radius:16px;padding:8px 4px;text-align:center;opacity:.5;filter:grayscale(1)}
+.pg-badge.got{opacity:1;filter:none;border:1.5px solid var(--brand1);background:var(--soft)}
+.pg-badge .bi{font-size:1.6rem;line-height:1.3}
+.pg-badge b{display:block;font-size:.8rem;line-height:1.25}
+.pg-badge small{display:block;font-size:.68rem;color:var(--muted);line-height:1.2;margin-top:2px}
+.pg-chart{width:100%;height:auto;display:block;margin-top:6px}
+.pg-grid{stroke:var(--line);stroke-width:1}
+.pg-ax{fill:var(--muted);font-size:9px}
+.pg-line{fill:none;stroke:var(--brand1);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.pg-area{fill:var(--brand1);opacity:.1}
+.pg-dot{fill:var(--card);stroke:var(--brand1);stroke-width:2.5}
+.pg-dot.pr{fill:#f5a800;stroke:#f5a800}
+.pg-delta{display:inline-block;border-radius:999px;padding:3px 12px;font-size:.82rem;font-weight:700;margin:4px 0}
+.pg-delta.up{background:rgba(22,163,74,.15);color:var(--ok)}
+.pg-delta.down{background:rgba(225,29,72,.12);color:var(--danger)}
+.pg-hist{margin-top:6px;display:grid;gap:4px}
+.pg-pr{padding:6px 0;border-bottom:1px solid var(--line)}
+.pg-pr:last-child{border-bottom:0}
+.pg-form{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pg-f{margin:0;font-size:.8rem}
+.pg-f input{margin-top:3px;padding:9px 8px;text-align:center}
+.pg-ba{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.pg-ba figure{margin:0;text-align:center;font-size:.8rem;color:var(--muted)}
+.pg-ba img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+.pg-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.pg-ph{position:relative;font-size:.7rem;color:var(--muted);text-align:center}
+.pg-ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
+.pg-ph button{position:absolute;top:4px;inset-inline-start:4px;width:24px;height:24px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:.7rem}
+.pg-home{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:start;border:1px solid var(--line);margin-bottom:12px;background:var(--card)}
+.pg-hl{display:flex;align-items:center;gap:10px}.pg-hl .e{font-size:1.8rem}.pg-hl small,.pg-hr small{display:block;color:var(--muted);font-size:.75rem;line-height:1.3}
+.pg-hr{text-align:center;flex:none}
+.t5{background:linear-gradient(135deg,#16a34a,#2dd4bf)}
+.gen-day{padding:6px 0;border-bottom:1px solid var(--line)}
+.lv-start{width:100%;margin-top:10px;padding:12px}
+
+/* ===== وضع التمرين المباشر ===== */
+body.lv-open{overflow:hidden}
+.lv{position:fixed;inset:0;z-index:80;background:var(--bg);display:flex;flex-direction:column;overflow-y:auto;padding:calc(10px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom))}
+.lv[hidden]{display:none}
+.lv-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.lv-x{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:1rem}
+.lv-prog{margin-bottom:10px}
+.lv-main{flex:1;display:flex;flex-direction:column;gap:10px;max-width:520px;width:100%;margin:0 auto}
+.lv-cnt{text-align:center;color:var(--muted);font-size:.85rem}
+.lv-name{margin:0;text-align:center;font-size:1.4rem;line-height:1.35}
+.lv-dots{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.lv-dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;color:var(--muted)}
+.lv-dot.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.lv-dot.cur{border-color:var(--brand1);color:var(--brand1);box-shadow:0 0 0 4px rgba(124,58,237,.16)}
+.lv-steps{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lv-st{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px;text-align:center}
+.lv-sl{font-size:.8rem;color:var(--muted);font-weight:700;margin-bottom:6px}
+.lv-sr{display:flex;align-items:center;gap:6px}
+.lv-sr button{width:44px;height:48px;border-radius:14px;border:0;background:var(--soft);font-size:1.3rem;font-weight:800;flex:none}
+.lv-sr input{text-align:center;font-size:1.5rem;font-weight:800;padding:8px 2px;min-width:0}
+.lv-go{border:0;border-radius:20px;background:var(--brand);color:#fff;font-size:1.2rem;font-weight:800;padding:18px;box-shadow:0 10px 24px rgba(79,70,229,.35)}
+.lv-go:active{transform:scale(.97)}
+.lv-rest{background:var(--card);border:2px solid var(--brand1);border-radius:22px;padding:12px;text-align:center}
+.lv-rest[hidden]{display:none}
+.lv-rl{color:var(--muted);font-weight:700;font-size:.85rem}
+.lv-rt{font-size:2.8rem;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.lv-rc{justify-content:center}
+.lv-log{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 14px;display:grid;gap:2px;font-size:.9rem}
+.lv-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;max-width:520px;width:100%;margin-inline:auto}
+.lv-nav .btn:disabled{opacity:.4}
+.lv-sum{text-align:center;justify-content:center}
+.lv-conf{font-size:4rem}
+.lv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.lv-grid div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 2px}
+.lv-grid b{display:block;font-size:1.4rem}.lv-grid span{font-size:.72rem;color:var(--muted)}
+
+/* المجسم: وسيلة إيضاح الحرارة */
+.b3-heatleg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.74rem;color:var(--muted);margin:4px 0 6px;font-weight:600}
+.b3-heatleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:4px;vertical-align:middle}
+@media (max-width:380px){.nav button span:last-child{font-size:.66rem}}
+.b3-heatleg:before{content:"رمادي = لسه متسجلتش · ";font-weight:700}

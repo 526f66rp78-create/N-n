@@ -51,12 +51,18 @@
       el("div", { class: "spread" }, el("h3", { style: "margin:0" }, day.name + (day.focus ? " — " + day.focus : "")),
         el("span", { class: "tag" }, done.length + " / " + total)),
       el("div", { class: "prog" }, bar),
-      el("div", { class: "muted small" }, done.length === total && total ? "خلّصت تمرين النهاردة 🎉🔥" : "علّم على التمرين لما تخلّصه ✅"));
+      el("div", { class: "muted small" }, done.length === total && total ? "خلّصت تمرين النهاردة 🎉🔥" : "علّم على التمرين لما تخلّصه ✅"),
+      el("button", { type: "button", class: "btn primary lv-start", onclick: function () { Dola.live.start(day); } }, "▶️ ابدأ التمرين (وضع الجيم)"));
 
     day.exercises.forEach(function (ex, i) {
       var isDone = done.indexOf(i) >= 0;
       var ck = el("button", { type: "button", class: "ck" + (isDone ? " on" : ""), "aria-label": "تم", "aria-pressed": isDone ? "true" : "false", onclick: function () {
-        toggleDone(day, i); render();
+        toggleDone(day, i);
+        if (doneSet(day).indexOf(i) >= 0) {
+          Dola.prog.touch(ex.lib || []);
+          if (doneSet(day).length === total && Dola.prog.finishWorkout({ day: day.id, name: day.name, dur: 0, sets: 0, vol: 0 })) UI.toast("🎉 خلّصت اليوم! +50 نقطة");
+        }
+        Dola.prog.changed(); render();
       } }, "✓");
       var info = el("div", { class: "grow" }, el("div", { class: "nm" }, (i + 1) + ". " + ex.name));
       var chips = el("div", { class: "chips" });
@@ -177,6 +183,22 @@
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   }
 
+  Dola.workoutsAPI = {
+    setDone: function (dayId, i, on) {
+      var day = allDays().filter(function (d) { return d.id === dayId; })[0]; if (!day) return;
+      var all = U.store.get(DONE, {}), k = doneKey(day), a = (all[k] || []).slice(), p = a.indexOf(i);
+      if (on && p < 0) a.push(i); else if (!on && p >= 0) a.splice(p, 1);
+      all[k] = a; U.store.set(DONE, all);
+    },
+    addDays: function (days, replaceGenerated) {
+      if (replaceGenerated) extra = extra.filter(function (d) { return !d.generated; });
+      days.forEach(function (d) { extra.push(d); });
+      saveExtra();
+      if (days.length) current = days[0].id;
+      render();
+    }
+  };
+
   Dola.mods.workouts = {
     init: function () {
       base = Dola.data.workouts; muscles = Dola.data.muscles; extra = U.store.get(KEY, []);
@@ -185,6 +207,7 @@
       tabsBox = el("div", { class: "scroller" });
       root.append(el("div", { class: "row", style: "margin-bottom:6px" },
         el("button", { type: "button", class: "btn primary", onclick: openDialog }, "+ أضف يوم"),
+        el("button", { type: "button", class: "btn soft", onclick: function () { Dola.planGen.open(); } }, "🤖 مولّد الخطة"),
         el("button", { type: "button", class: "btn soft", onclick: exportJson }, "⬇️ تصدير workouts.json")), tabsBox);
       dayBox = el("div", {}); root.append(dayBox, timerCard(),
         el("p", { class: "muted small", style: "padding:0 6px" }, "الأيام اللي بتضيفها بتتحفظ في المتصفح ده بس. عشان تثبتها في الريبو: اضغط \"تصدير\" واستبدل ملف workouts.json بالملف اللي نزل."));

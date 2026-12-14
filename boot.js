@@ -16,11 +16,12 @@
   Promise.all(["foods.json", "diet.json", "workouts.json", "muscles.json"].map(getJSON))
     .then(function (res) {
       Dola.data = { foods: res[0], diet: res[1], workouts: res[2], muscles: res[3] };
-      ["home", "food", "diet", "workouts"].forEach(function (id) { Dola.mods[id].init(); });
+      ["home", "food", "diet", "workouts", "progress"].forEach(function (id) { Dola.mods[id].init(); });
       Dola.mods.body = {
         show: function () { if (window.DolaBody) DolaBody.resize(); }
       };
       window.DolaBody.init(U.$("#tab-body"), { muscles: Dola.data.muscles, plan: Dola.workoutPlan() });
+      if (window.DolaBody && DolaBody.setHeat) DolaBody.setHeat(Dola.prog.heat());
       var h = (location.hash || "").replace("#", "");
       Dola.go(h || "home", true);
     })
