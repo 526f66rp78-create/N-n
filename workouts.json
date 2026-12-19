@@ -243,6 +243,92 @@
           "original": "Cardio 45 min"
         }
       ]
+    },
+    {
+      "id": "day4",
+      "name": "اليوم الرابع",
+      "focus": "دراع (بايسبس وترايسبس)",
+      "exercises": [
+        {
+          "name": "ترايسبس حبل (Tri Rope)",
+          "sets": "3",
+          "reps": "8 - 8 - 25",
+          "weight": "",
+          "notes": "مجموعتين: 8 بأقصى وزن، 8 وزن خفيف، 8 بأقصى وزن. التالتة 25 تكرار",
+          "original": "Tri rope 8 max / 8 light weight / 8 max / 2 setts / Third one 25",
+          "lib": [
+            "tri-pushdown"
+          ]
+        },
+        {
+          "name": "سكل كراشر بار + سوبر ست بايسبس بار",
+          "sets": "",
+          "reps": "",
+          "weight": "",
+          "notes": "آخر مجموعة بوزن خفيف 25 تكرار",
+          "original": "Skull crusher with bar super barbell bi / Last sett light weight 25",
+          "lib": [
+            "skull-crusher",
+            "barbell-curl"
+          ]
+        },
+        {
+          "name": "هامر كيرل (ورا بعض)",
+          "sets": "",
+          "reps": "8",
+          "weight": "",
+          "notes": "8 تكرارات لكل ذراع، ذراع ورا ذراع",
+          "original": "hummer curl rep and rep 8 rep 2 sides",
+          "lib": [
+            "hammer-curl"
+          ]
+        },
+        {
+          "name": "متوازي ضيق + ضغط ضيق (Close Dips & Close Push-ups)",
+          "sets": "",
+          "reps": "",
+          "weight": "",
+          "notes": "",
+          "original": "close dips & close push ups",
+          "lib": [
+            "tri-dips"
+          ]
+        },
+        {
+          "name": "سبايدر كيرل + بريتشر ماشين",
+          "sets": "",
+          "reps": "",
+          "weight": "",
+          "notes": "",
+          "original": "spider curl & bourse machine",
+          "lib": [
+            "preacher-curl"
+          ]
+        },
+        {
+          "name": "هامر كيرل 50 تكرار (دروب ست)",
+          "sets": "1",
+          "reps": "50",
+          "weight": "",
+          "notes": "دروب ست",
+          "original": "hummer 50 rep drop 1 sett",
+          "lib": [
+            "hammer-curl"
+          ]
+        },
+        {
+          "name": "أوفر هيد كيك باك (Overhead Kick Back)",
+          "sets": "2",
+          "reps": "8 - 8",
+          "weight": "",
+          "notes": "بدون راحة",
+          "original": "overhead kick back 8-8 with out rest",
+          "lib": [
+            "tri-overhead",
+            "tri-kickback"
+          ]
+        }
+      ]
     }
   ]
 }
